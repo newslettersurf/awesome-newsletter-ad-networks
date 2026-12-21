@@ -48,6 +48,7 @@
 
 ## Resources
 
+- [B2B Influencers](https://b2binfluencer.marketing/newsletters/) — Find newsletters by topic and check which sponsors appeared in past issues.
 - [InboxReads](https://inboxreads.co/) — Newsletter industry news and analysis.
 - [Newsletter Operator](https://newsletteroperator.com/) — Newsletter growth and monetization resources.
 
